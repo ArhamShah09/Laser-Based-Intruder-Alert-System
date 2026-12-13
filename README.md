@@ -50,12 +50,6 @@ Use module-appropriate supply voltages. Never aim the laser at anyone's eyes or 
 
 This was a group hardware project. Original project photographs are currently unavailable. The supplied original sketch is preserved separately from the analog-input adaptation; no claim is made that the adapted sketch is the exact original submission.
 
-## Contributors
-
-Add the actual group members and their contributions:
-- Arham Shah — [add actual contribution]
-- [Teammate name] — [add actual contribution]
-
 ## Possible future improvements
 - Reset/mute button and status LED
 - Adjustable sensitivity or automatic calibration
